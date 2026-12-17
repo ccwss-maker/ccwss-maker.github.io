@@ -1,25 +1,22 @@
 /* ==========================================================================
-   Compact layout for the text sections, publications and patents, similar to
-   sairlab.org. Projects and Honors and Awards keep their original layout.
-   To go back to the large layout, remove `@import "compact"` in main.scss.
+   Compact publication list with small covers, similar to sairlab.org.
+   Titles match the patent and award titles, the other lines match the project
+   text, so the whole page uses one type scale.
    ========================================================================== */
 
 .page__content {
-  h1 { margin: 1em 0 0.4em; font-size: 1.25rem; }
-  h2 { margin: 0.6em 0 0.2em; font-size: 1.05rem; }
-
-  /* direct children only, so the project and award blocks are not affected */
-  > p, > ul, > ol, p[id^="patent-"] { font-size: 0.93rem; }
-  p[id^="patent-"] { margin-bottom: 6px !important; }
+  h1 { margin: 1em 0 0.4em; }
+  h2 { margin: 0.6em 0 0.3em; }
 }
 
 /* publication list, see _includes/publications/entry.html */
 .pub-entry {
   display: flex;
-  gap: 12px;
-  padding: 6px 0;
-  font-size: 0.87rem;
-  line-height: 1.4;
+  gap: 16px;
+  padding: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
 
   .pub-cover {
     flex: 0 0 170px;
@@ -29,8 +26,7 @@
   }
 
   .pub-info { flex: 1 1 0; min-width: 0; }
-  .pub-title { font-weight: 600; color: #222; }
-  .pub-authors strong { color: #111; }
+  .pub-title { font-size: 1rem; font-weight: 700; color: $text-color; }
   sup { font-size: 0.8em; line-height: 0; vertical-align: 0.3em; top: 0; }
 
   .pub-links {
@@ -42,8 +38,8 @@
 
     a {
       padding: 0 8px;
-      font-size: 0.72rem;
-      line-height: 20px;
+      font-size: 0.8rem;
+      line-height: 22px;
       color: #fff;
       background: #00369f;
       border-radius: 4px;
