@@ -17,18 +17,18 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Tianxin Hu, recently graduated with an **M.Sc. in Computer Control and Automation** from **Nanyang Technological University (NTU), Singapore**, under the supervision of **[Prof. Lihua Xie](https://scholar.google.com/citations?user=Fmrv3J8AAAAJ&hl=en)**. 
+I am Tianxin Hu, a **Research Assistant** at the **[Centre for Advanced Robotics Technology Innovation (CARTIN)](https://www.ntu.edu.sg/cartin)**, **Nanyang Technological University (NTU), Singapore**, in **[Prof. Lihua Xie](https://scholar.google.com/citations?user=Fmrv3J8AAAAJ&hl=en)**'s group. I received my **M.Sc. in Computer Control and Automation** from NTU in 2026. 
 My background is in **optimization-based planning and control** for autonomous systems, with practical experience in ROS/ROS2, C++/Python, and simulation-driven validation. 
 
 I am currently transitioning toward **reinforcement learning for robot locomotion**, with ongoing work spanning quadruped locomotion and humanoid control.
 More broadly, I am interested in integrating **structured dynamical priors** into **learning-based control** to achieve **robust, interpretable, and natural robot locomotion**.
-Selected ongoing work is listed below under **[Ongoing Explorations](#ongoing-rl-locomotion)**.
+{% comment %}Selected ongoing work is listed below under **[Ongoing Explorations](#ongoing-rl-locomotion)**.{% endcomment %}
 
 <span class='anchor' id='current-position'></span>
 
 # 💼 Current Position
 - *Jun 2026 – Present*, **Nanyang Technological University (NTU), Singapore**  
-  *Research Assistant, Prof. Lihua Xie’s Group*  
+  *Research Assistant, Centre for Advanced Robotics Technology Innovation (CARTIN), Prof. Lihua Xie’s Group*  
   Working on a humanoid robotics project with Chery Robotics, focusing on reinforcement learning for humanoid locomotion in embodied task execution scenarios.
 
 # 📖 Education
@@ -47,13 +47,14 @@ Selected ongoing work is listed below under **[Ongoing Explorations](#ongoing-rl
 
 # 📝 Publications 
 ## ✅ Accepted & Published
-{% include publications/offworld_iros2026/index.html %}
 {% include publications/objecttracking_icarcv2026/index.html %}
+{% include publications/offworld_iros2026/index.html %}
 {% include publications/lunarplan_icca2026/index.html %}
-{% include publications/svplan_icra2025/index.html %}
-{% include publications/msagv_jai2025/index.html %}
 {% include publications/tgsformer_cvpr2026/index.html %}
+{% include publications/msagv_jai2025/index.html %}
+{% include publications/svplan_icra2025/index.html %}
 
+{% comment %}
 <span class='anchor' id='ongoing-rl-locomotion'></span>
 
 # 🤖 Ongoing Explorations
@@ -63,6 +64,7 @@ Selected ongoing work is listed below under **[Ongoing Explorations](#ongoing-rl
   </summary>
   {% include ongoing_work/go2_parkour/index.html %}
 </details>
+{% endcomment %}
 
 # 📜 Patents
 {% include patents/index.html %}
