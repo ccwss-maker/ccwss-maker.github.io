@@ -46,7 +46,6 @@ More broadly, I am interested in integrating **structured dynamical priors** int
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 📝 Publications 
-<p class="pub-legend"><sup>*</sup> Equal contribution</p>
 
 ## First-Author Publications
 {% include publications/lunarplan_icca2026/index.html %}
