@@ -1,41 +1,10 @@
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICCA 2026 Oral</div>
-      <img src='images/publications/lunarplan_icca2026/motivation.jpg' alt="sym" width="100%" style="border-radius:8px; margin-bottom: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
-      <!-- <video src='images/publications/lunarplan_icca2026/simulation.mp4' width="100%" playsinline autoplay loop muted style="border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);"></video> -->
-    </div>
-  </div>
-
-  <div class='paper-box-text'>
-    <h3 style="margin:0 0 6px 0; font-size:1.3rem; font-weight:700; color:#222;">
-      Energy-Constrained Navigation for Planetary Rovers With Singular Internal Power Source
-    </h3>
-
-    <p style="margin:4px 0 10px 0; font-size:0.9rem; color:#666; font-style:italic;">
-      Accepted as an <strong>oral presentation</strong> at the <strong>IEEE International Conference on Control &amp; Automation (ICCA)</strong>, June 2026
-    </p>
-
-
-    <p style="margin:0 0 12px 0; font-size:0.95rem; color:#444;">
-      <strong>Tianxin Hu</strong><sup style="font-size:1.0em;">*</sup>, 
-      Weixiang Guo<sup style="font-size:1.0em;">*</sup>, 
-      Rui Qian, Jiaye Jin, Haoran Zhao, Shenghai Yuan, Lihua Xie
-    </p>
-    
-    <div style="background:#f3f4f6; border-left:3px solid #2b6cb0;
-                padding:12px 14px; border-radius:6px; margin:0.5em 0 1.2em 0;">
-      <i class="fas fa-lightbulb" style="color:#2b6cb0; margin-right:8px;"></i>
-      <span style="font-size:0.96rem; line-height:1.6; color:#333;">
-        We present an energy-constrained trajectory planning framework for planetary rovers powered by an RTG. The method ensures smooth and dynamically feasible trajectories while strictly satisfying instantaneous power and cumulative energy limits.
-      </span>
-    </div>
-
-    <div style="margin-top:1em; text-align:center;">
-      <a href="https://ieeexplore.ieee.org/abstract/document/11618131"
-        style="margin:0 1em; text-decoration:underline;">
-        <i class="fas fa-fw fa-file-alt"></i> Paper
-      </a>
-    </div>
-  </div>
-</div>
+{% include publications/entry.html
+  id="lunarplan-icca2026"
+  title="Energy-Constrained Navigation for Planetary Rovers With Singular Internal Power Source"
+  authors="Tianxin Hu<sup>*</sup>, Weixiang Guo<sup>*</sup>, Rui Qian, Jiaye Jin, Haoran Zhao, Shenghai Yuan, Lihua Xie"
+  venue="<em>IEEE International Conference on Control &amp; Automation (ICCA)</em>, Jun. 2026"
+  cover="EnergyConstrainedNavigation.mp4"
+  links="Paper | https://ieeexplore.ieee.org/abstract/document/11618131"
+  note="Selected as Oral presentation"
+%}
+{% comment %} Summary (hidden): We present an energy-constrained trajectory planning framework for planetary rovers powered by an RTG. The method ensures smooth and dynamically feasible trajectories while strictly satisfying instantaneous power and cumulative energy limits. {% endcomment %}

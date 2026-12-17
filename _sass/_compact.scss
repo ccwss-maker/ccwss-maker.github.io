@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Compact layout for the text sections, publications and patents, similar to
+   sairlab.org. Projects and Honors and Awards keep their original layout.
+   To go back to the large layout, remove `@import "compact"` in main.scss.
+   ========================================================================== */
+
+.page__content {
+  h1 { margin: 1em 0 0.4em; font-size: 1.25rem; }
+  h2 { margin: 0.6em 0 0.2em; font-size: 1.05rem; }
+
+  /* direct children only, so the project and award blocks are not affected */
+  > p, > ul, > ol, p[id^="patent-"] { font-size: 0.93rem; }
+  p[id^="patent-"] { margin-bottom: 6px !important; }
+}
+
+.pub-legend { margin: 0 !important; font-size: 0.8rem; color: #666; }
+
+/* publication list, see _includes/publications/entry.html */
+.pub-entry {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  font-size: 0.87rem;
+  line-height: 1.4;
+
+  .pub-cover {
+    flex: 0 0 170px;
+    padding-top: 2px;
+
+    img, video { display: block; width: 100%; height: auto; border-radius: 0; }
+  }
+
+  .pub-info { flex: 1 1 0; min-width: 0; }
+  .pub-title { font-weight: 600; color: #222; }
+  .pub-authors strong { color: #111; }
+  sup { font-size: 0.8em; line-height: 0; vertical-align: 0.3em; top: 0; }
+
+  .pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3px;
+    margin-top: 3px;
+
+    a {
+      padding: 0 8px;
+      font-size: 0.72rem;
+      line-height: 20px;
+      color: #fff;
+      background: #00369f;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+    a:hover { background: #1f57c8; }
+  }
+
+  .pub-note { margin-left: 4px; color: #d40000; }
+}
+
+@media (max-width: 600px) {
+  .pub-entry .pub-cover { flex-basis: 110px; }
+}

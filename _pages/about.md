@@ -46,13 +46,18 @@ More broadly, I am interested in integrating **structured dynamical priors** int
 - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 📝 Publications 
-## ✅ Accepted & Published
-{% include publications/objecttracking_icarcv2026/index.html %}
-{% include publications/offworld_iros2026/index.html %}
+<p class="pub-legend"><sup>*</sup> Equal contribution</p>
+
+## First-Author Publications
 {% include publications/lunarplan_icca2026/index.html %}
-{% include publications/tgsformer_cvpr2026/index.html %}
 {% include publications/msagv_jai2025/index.html %}
 {% include publications/svplan_icra2025/index.html %}
+
+## Collaborative Publications
+{% include publications/airleg_arxiv2026/index.html %}
+{% include publications/objecttracking_icarcv2026/index.html %}
+{% include publications/offworld_iros2026/index.html %}
+{% include publications/tgsformer_cvpr2026/index.html %}
 
 {% comment %}
 <span class='anchor' id='ongoing-rl-locomotion'></span>

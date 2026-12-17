@@ -1,0 +1,29 @@
+{%- comment -%}
+  One row of the publication list, in the style of sairlab.org.
+  Parameters: id, title, authors, venue, cover (file in images/publications/covers),
+  links ("Label | url || Label | url"), note (optional, shown in red).
+{%- endcomment -%}
+<div class="pub-entry" id="{{ include.id }}">
+  <div class="pub-cover">
+    {%- if include.cover contains '.mp4' -%}
+    <video src="images/publications/covers/{{ include.cover }}" autoplay loop muted playsinline></video>
+    {%- else -%}
+    <img src="images/publications/covers/{{ include.cover }}" alt="Cover of {{ include.title | escape }}">
+    {%- endif -%}
+  </div>
+  <div class="pub-info">
+    <div class="pub-title">{{ include.title }}</div>
+    <div class="pub-authors">{{ include.authors | replace: 'Tianxin Hu', '<strong>Tianxin Hu</strong>' }}</div>
+    <div class="pub-venue">{{ include.venue }}</div>
+    <div class="pub-links">
+      {%- assign links = include.links | split: '||' -%}
+      {%- for link in links -%}
+        {%- assign parts = link | split: '|' -%}
+        {%- assign label = parts[0] | strip -%}
+        {%- assign url = parts[1] | strip -%}
+        <a href="{{ url }}" target="_blank" rel="noopener">{{ label }}</a>
+      {%- endfor -%}
+      {%- if include.note -%}<span class="pub-note">{{ include.note }}</span>{%- endif -%}
+    </div>
+  </div>
+</div>
